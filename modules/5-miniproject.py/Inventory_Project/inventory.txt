@@ -1,0 +1,8 @@
+P001,Laptop,Electronics,58000,2,1
+P002,Mouse,Electronics,500,20,5
+P003,Keyboard,Electronics,1200,10,3
+P004,Notebook,Stationery,50,100,20
+P005,Pen,Stationery,10,200,50
+P006,Shampoo,FMCG,180,25,5
+P007,Soap,FMCG,40,50,10
+P008,Bottle,Stationery,120,15,3

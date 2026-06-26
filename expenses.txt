@@ -1,0 +1,2 @@
+travel | food | 6000.0 | 
+collage | other | 5000.0 | 22-6-2026

@@ -1,0 +1,10 @@
+ISBN : 978001
+Title : python programming
+Author : shree deore 
+Status : Available
+------------------------------
+ISBN : 978002
+Title : data structures
+Author : Seymour Lipschutz
+Status : Available
+------------------------------
